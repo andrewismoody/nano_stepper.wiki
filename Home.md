@@ -7,9 +7,13 @@ If you want to support the work on the firmware and hardware consider buying har
 
 # How to Install 
 [Getting Started](https://github.com/andrewismoody/nano_stepper/wiki/1.-Getting-Started)
+
 [Board Installation](https://github.com/andrewismoody/nano_stepper/wiki/2.-Board-Installation)
+
 [Wiring to Ramps Controller](https://github.com/andrewismoody/nano_stepper/wiki/3.-Wiring-to-Ramps-Controller)
+
 [Wiring to Grbl Controller](https://github.com/andrewismoody/nano_stepper/wiki/4.-Wiring-to-Grbl-Controller)
+
 [Upgrading Firmware](https://github.com/andrewismoody/nano_stepper/wiki/5.-Upgrading-Firmware)
 
 [Further Details and to purchase Hardware](http://misfittech.net/product/nano-zero-stepper/)
