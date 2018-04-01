@@ -14,6 +14,8 @@ If you want to support the work on the firmware and hardware consider buying har
 
 [Wiring to Grbl Controller](https://github.com/andrewismoody/nano_stepper/wiki/4.-Wiring-to-Grbl-Controller)
 
-[Upgrading Firmware](https://github.com/andrewismoody/nano_stepper/wiki/5.-Upgrading-Firmware)
+[Setting Up Arduino IDE](https://github.com/andrewismoody/nano_stepper/wiki/5.-Setting-Up-Arduino-IDE)
+
+[Upgrading Firmware](https://github.com/andrewismoody/nano_stepper/wiki/6.-Upgrading-Firmware)
 
 [Further Details and to purchase Hardware](http://misfittech.net/product/nano-zero-stepper/)
